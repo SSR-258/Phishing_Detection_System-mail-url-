@@ -23,3 +23,7 @@ staticfiles/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Local model backups and temporary files
+ml_models/phishing_mail_check_backup.pkl
+ml_models/phishing_mail_check_new.pkl
