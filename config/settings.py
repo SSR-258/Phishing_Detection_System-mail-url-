@@ -29,15 +29,6 @@ DEBUG = os.environ.get("DJANGO_DEBUG", "False").lower() == "true"
 
 ALLOWED_HOSTS = ["localhost", "127.0.0.1"]
 
-if os.environ.get("RENDER_EXTERNAL_HOSTNAME"):
-    render_hostname = os.environ.get("RENDER_EXTERNAL_HOSTNAME")
-    ALLOWED_HOSTS.append(render_hostname)
-
-    CSRF_TRUSTED_ORIGINS = [
-        f"https://{render_hostname}"
-    ]
-
-SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 
 # Application definition
 
